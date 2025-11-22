@@ -1,0 +1,103 @@
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        body{
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            height:100vh;
+            border-color: #fefefe;
+        }
+
+        .container{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: #a1a1a1a1;
+            border-radius:3px;
+            min-height:400px;
+            min-width:400px;
+           box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+        }
+        
+        .container-box{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap:10px;
+        }
+        .container-box input{
+            width:250px;
+            padding:10px;
+            border: none;
+            flex:1;
+            border-radius:6px;
+            box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+        }
+
+        .container-box #btn{
+            border-radius:3px;
+            height:38px;
+            padding:10px;
+            border:none;
+            font-weight: 600;
+            box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+
+        }
+        h1{
+            text-align: center;
+            padding:20px;
+        }
+
+        .container ul{
+            list-style-type: none;
+            flex:1;
+            padding: 10px 0px;
+        }
+       .container ul li{
+        margin:6px;
+        padding:20px;
+        box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+        width:320px;
+        display: flex;
+        align-items:left;
+        justify-content: space-around;
+        background-color: #d1cccc;
+        overflow:auto;
+        text-align: left;
+        
+
+       }
+
+       .e-btn{
+        padding:5px;
+        width:50px;
+        border:none;
+        box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+         border-radius: 2px;
+        font-family: sans-serif;
+        font-weight: 500;
+       }
+
+       .d-btn
+       {
+        padding:5px;
+        width:50px;
+        border:none;
+        border-radius: 2px;
+        font-family: sans-serif;
+        font-weight: 500;
+        box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+       }
+
+       #ch
+       {
+        height:20px;
+        width:20px;
+       }
+
+  
